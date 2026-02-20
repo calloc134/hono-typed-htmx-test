@@ -11,7 +11,7 @@
   "dependencies": {
     "@hono/node-server": "^1.19.7",
     "@hono/standard-validator": "^0.2.0",
-    "hono": "^4.11.0",
+    "hono": "^4.11.10",
     "valibot": "^1.2.0"
   },
   "devDependencies": {
